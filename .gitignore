@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.demo-output/
+output/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,49 @@
+{
+  "name": "live-demo-cut",
+  "version": "0.1.0",
+  "description": "Record real running web apps with Playwright, capture tab audio or silent video, generate Gemini TTS narration and subtitles, and re-render only changed scenes with FFmpeg.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "public",
+    "LICENSE",
+    "README.md"
+  ],
+  "bin": {
+    "live-demo-cut": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "demo",
+    "playwright",
+    "ffmpeg",
+    "gemini-tts",
+    "video-automation",
+    "walkthrough",
+    "narration"
+  ],
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.52.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

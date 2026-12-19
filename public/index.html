@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>live-demo-cut — Review Workspace</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1 id="projectTitle">live-demo-cut</h1>
+      <span id="audioModeBadge" class="badge">loading...</span>
+      <span id="ttsBadge" class="badge">TTS</span>
+    </div>
+    <div class="controls">
+      <button id="rerunAllBtn">변경된 씬 반영 재합성</button>
+    </div>
+  </header>
+
+  <div id="statusBar" class="status-bar"></div>
+
+  <main>
+    <section class="card">
+      <h2>
+        <span id="playerHeading">최종 데모 영상</span>
+        <span id="takeMeta" class="muted-meta"></span>
+      </h2>
+      <video id="videoPlayer" controls playsinline></video>
+      <div id="takeBar" class="take-bar"></div>
+      <div id="downloadRow" class="meta-row"></div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>씬별 스토리보드 &amp; 부분 재녹화</span>
+        <span id="sceneCount" class="muted-meta"></span>
+      </h2>
+      <div id="sceneList" class="scene-list"></div>
+    </section>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
